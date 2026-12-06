@@ -23,7 +23,3 @@ Same cells and the same cell annotations (`obs`) as `BTS-v1`.
 - A new scVI integration was added: 5,000 highly variable genes (`cell_ranger` flavour, batch key `Dataset`), scVI on `counts` with batch key `Dataset` and categorical covariate `Assay`, 10 latent dimensions, 20 epochs, seed 0 (scanpy 1.10.4, anndata 0.12.16, scvi-tools 1.2.2). Results are in `obsm/X_scVI_hvg5000_corrected`, `obsm/X_umap_hvg5000_corrected` and `obs/leiden_0.5_scvi_hvg5000` (43 clusters). The `BTS-v1` embedding is kept in `obsm/X_scVI_sampleID` and `obsm/X_umap`.
 
 Used by (2026-11-15): `human-brain-geometry-dev` (BTSdiff), `asd-oligogenic-geometry-dev`.
-
-## Other atlases
-
-The second-generation brain atlas (`BTS2-2026`) is a separate atlas built from other datasets. It is not a release of this repository.
